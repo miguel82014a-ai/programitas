@@ -1,0 +1,152 @@
+
+migue@ASUS MINGW64 ~
+$ ls
+ AppData/                                       Documents/         NTUSER.DAT
+ BrawlhallaRenders/                             Downloads/         NTUSER.DAT{5a1c560d-2df2-11f0-8b
+ BrawlhallaReplays/                            'Entorno de red'@   NTUSER.DAT{5a1c560d-2df2-11f0-8b
+'Configuración local'@                          Favorites/         NTUSER.DAT{5a1c560d-2df2-11f0-8b
+ Contacts/                                      Impresoras@        OneDrive/
+ Cookies@                                       Links/             Pictures/
+'Datos de programa'@                           'Menú Inicio'@      Plantillas@
+ Desktop/                                      'Mis documentos'@   Reciente@
+'Documento nuevo 1.2025_08_14_17_40_11.0.svg'   Music/            'Saved Games'/
+
+migue@ASUS MINGW64 ~
+$ cd Documents
+
+migue@ASUS MINGW64 ~/Documents
+$ ls
+'Electronic Arts'/                                                          'Mis vídeos'@
+'Entre la Libertad y la Proteccion-Isabela Arcila Suarez Once.docx'         'My Games'/
+ FichaTecnicaLobster.pdf                                                     NetBeansProjects/
+ FlujoTres.drawio.txt                                                       'Plantillas personaliza
+'ILUSTRACIONGOKU-Miguel Muñoz.png'                                           Poo.drawio.txt
+ IlustracionGoku.psd                                                        'PractLuigi-Miguel Muño
+ IlustracionLobster.ai                                                       PracticaLuigi-2.svg
+'Infografia .pdf'                                                            PracticaLuigi-i.ai
+ Infografia-01.svg                                                          'TecnDibujo-Miguel Muño
+'Infografia-Miguel Muñoz.pdf'                                               'TecnDibujo-Miguel Muño
+ Infografia.ai                                                              'TecnDibujo-Miguel Muño
+ InfografiaApple/                                                           'TecnDibujo-Miguel Muño
+ InfografiaApple.ai                                                          TrabjoJP.pdf
+'La Erosión de la Privacidad en la Era Digital - Laura Muñoz Flor 11.docx'   desktop.ini
+'Mi música'@                                                                 dia.drawio.txt
+'Miguel Angel Muñoz Flor-2247183'/                                           dibujo.svg
+'Miguel Angel Muñoz Flor-2247183.zip'                                        proyectodeclase/
+'Mis imágenes'@
+
+migue@ASUS MINGW64 ~/Documents
+$ cd proyectodeclase
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase
+$ git init
+Initialized empty Git repository in C:/Users/migue/Documents/proyectodeclase/.git/
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ ls
+programita.txt
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        programita.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git add programita.txt
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   programita.txt
+
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   programita.txt
+
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git commit -am"creamos un archivo que se llama programita.txt"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'migue@ASUS.(none)')
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git config --global user.name "miguel82014a-ai"
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ ^C
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git config --global user.email "miguel82014a@gmail.com"
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   programita.txt
+
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git commit -am "Creamos un archivo llamado programita.txt"
+[master (root-commit) b9c32db] Creamos un archivo llamado programita.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 programita.txt
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   programita.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git add programita.txt
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$ git commit -am "Creamos codigoo a lo locoo"
+[master abe52c1] Creamos codigoo a lo locoo
+ 1 file changed, 1 insertion(+)
+
+migue@ASUS MINGW64 ~/Documents/proyectodeclase (master)
+$
